@@ -1,3 +1,5 @@
+# SonarQube Wiki Page:
+
 → Code Coverage Percentage (> 80%): 
 Ensures a high proportion of your code is tested, reducing bugs. 
 
